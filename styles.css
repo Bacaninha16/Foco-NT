@@ -1,0 +1,97 @@
+/* Fonte e cores base */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f4f4f4;
+  color: #111;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* Cabeçalho */
+header {
+  background-color: #0f1724;
+  color: #fff;
+  padding: 20px 10px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2em;
+}
+
+nav a {
+  color: #06b6d4;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Conteúdo principal */
+main {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+}
+
+/* Seções de notícias */
+section, article {
+  background: #fff;
+  padding: 15px 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Títulos das notícias */
+section h2, article h2 {
+  color: #0f1724;
+  margin-top: 0;
+}
+
+/* Imagens das notícias */
+article img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 15px 0;
+  border-radius: 5px;
+}
+
+/* Rodapé */
+footer {
+  background-color: #0f1724;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+/* Texto da fonte */
+.fonte {
+  font-size: 0.9em;
+  color: #555;
+  margin-top: 20px;
+}
+
+/* Notícias recentes (index.html) */
+section.recentes p {
+  color: #333;
+}
+
+/* Responsivo para celular */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.5em;
+  }
+  nav a {
+    margin: 0 8px;
+  }
+}
+
